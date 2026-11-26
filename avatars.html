@@ -30,17 +30,17 @@
     <section class="flex flex-col gap-3 md:flex-row lg:flex-row justify-between p-4 lg:p-10 border-b-2 border-b-[#53eafd] bg-linear-to-b from-[#53eafd] via-[#f6503f] to-[#B89B5E] lg:bg-linear-to-r md:bg-linear-to-r">
 
         <!-- CONFEDERATION -->
-        <button type="button" id="confederation-btn" class="uppercase text-[#53eafd] bg-[#25344e] font-bold text-2xl font-[Orbitron] border py-4 px-10 rounded-2xl hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 drop-shadow-[0_0_4px_#08c5ff]">
+        <button type="button" id="confederation-btn" class="uppercase text-[#53eafd] bg-[#25344e] font-bold text-2xl font-[Orbitron] border py-4 px-10 rounded-2xl hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 drop-shadow-[0_0_4px_#08c5ff] cursor-pointer">
           confederation
         </button>
 
         <!-- RESISTANCE -->
-        <button type="button" id="resistance-btn" class="uppercase text-[red] bg-[#581C1C] font-bold text-2xl font-[Orbitron] border py-4 px-10 rounded-2xl hover:shadow-[0_0_12px_6px_rgba(88,28,28,1.0)] transition-all duration-300 hover:scale-105 drop-shadow-[0_0_6px_#FF0000]">
+        <button type="button" id="resistance-btn" class="uppercase text-[red] bg-[#581C1C] font-bold text-2xl font-[Orbitron] border py-4 px-10 rounded-2xl hover:shadow-[0_0_12px_6px_rgba(88,28,28,1.0)] transition-all duration-300 hover:scale-105 drop-shadow-[0_0_6px_#FF0000] cursor-pointer">
           resistance
         </button>
 
         <!-- OTHERS -->
-        <button type="button" id="others-btn" class="uppercase text-white bg-[#B89B5E] font-bold text-2xl font-[Orbitron] border border-[#D4D4D8] py-4 px-10 rounded-2xl hover:shadow-[0_0_12px_4px_rgba(161,161,170,0.5)] transition-all duration-300 hover:scale-105 drop-shadow-[0_0_6px_#B89B5E]">
+        <button type="button" id="others-btn" class="uppercase text-white bg-[#B89B5E] font-bold text-2xl font-[Orbitron] border border-[#D4D4D8] py-4 px-10 rounded-2xl hover:shadow-[0_0_12px_4px_rgba(161,161,170,0.5)] transition-all duration-300 hover:scale-105 drop-shadow-[0_0_6px_#B89B5E] cursor-pointer">
           others
         </button>
     </section>
@@ -154,6 +154,27 @@
       <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1740036799/Ava_Jester_v2b_eeraoo.webp" alt="">
       <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1740036799/Ava_syndicate_conf_crop_fu6gqs.webp" alt="">
     </section>
+
+    <!-- LIGHTBOX -->
+  <div id="avatarInfo" class="hidden flex-col gap-3 justify-center items-center fixed inset-0 z-50 bg-black/90 ">
+
+  <!-- CLOSE BUTTON  -->
+  <div id="hideAvatarBtn" class="flex w-12 h-12 items-center border-2 border-[#53eafd]/30 rounded-full justify-center absolute right-8 top-10 cursor-pointer hover:scale-110 animation-all duration-300">
+    <i class="fa-solid fa-xmark text-[#53eafd] "></i>
+  </div>
+
+  <!-- PREVIOUS BUTTON  -->
+  <div id="previous" class="absolute left-0 md:left-10 lg:left-10 border-2 border-[#53eafd]/30 p-3 cursor-pointer">
+    <i class="fa-solid fa-backward text-[#53eafd]"></i>
+  </div>
+
+  <!-- FORWARD BUTTON  -->
+  <div id="forward" class="absolute right-0 md:right-10 lg:right-10 border-2 border-[#53eafd]/30 p-3 cursor-pointer">
+    <i class="fa-solid fa-forward text-[#53eafd]"></i>
+  </div>
+
+  <img id="avatarImg" src="" alt="" class="max-w-[90vw] max-h-[90vh] w-auto h-auto object-contain">
+</div>
   </main>
 
   <script src="avatars.js"></script>
