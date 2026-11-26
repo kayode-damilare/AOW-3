@@ -36,43 +36,43 @@
     <section class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 p-10 gap-4 border-b border-b-[#53eafd]">
 
       <!-- AUTUMN -->
-      <a href="" data-category="Autumn" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 ">
+      <div id="autumn" data-category="Autumn" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 cursor-pointer ">
         <p class="text-[#53eafd] font-bold font-[Orbitron] group-hover:drop-shadow-[0_0_4px_#08c5ff]">
           Autumn
         </p>
-      </a>
+      </div>
 
       <!-- WINTER -->
 
-      <a href="" data-category="Winter" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 ">
+      <div id="winter" data-category="Winter" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 cursor-pointer ">
         <p class="text-[#53eafd] font-bold font-[Orbitron] group-hover:drop-shadow-[0_0_4px_#08c5ff]">
           Winter
         </p>
-      </a>
+      </div>
       
       <!-- DESERT -->
 
-      <a href="" data-category="Desert" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 ">
+      <div id="desert" data-category="Desert" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 cursor-pointer ">
         <p class="text-[#53eafd] font-bold font-[Orbitron] group-hover:drop-shadow-[0_0_4px_#08c5ff]">
           Desert
         </p>
-      </a>
+      </div>
 
       <!-- JUNGLE -->
 
-      <a href="" data-category="Jungle" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 ">
+      <div id="jungle" data-category="Jungle" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 cursor-pointer ">
         <p class="text-[#53eafd] font-bold font-[Orbitron] group-hover:drop-shadow-[0_0_4px_#08c5ff]">
           Jungle
         </p>
-      </a>
+      </div>
 
       <!-- MIDLAND -->
 
-      <a href="#" data-category="Mid-Land" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 ">
+      <div id="midland" data-category="Mid-Land" class="map-category flex bg-[#25344e] p-4 items-center justify-center rounded-[20px] border border-[#53eafd] group hover:shadow-[0_0_12px_6px_rgba(8,197,255,0.4)] transition-all duration-300 hover:scale-105 cursor-pointer ">
         <p class="text-[#53eafd] font-bold font-[Orbitron] group-hover:drop-shadow-[0_0_4px_#08c5ff]">
           Mid-Land
         </p>
-      </a>
+      </div>
     </section>
 
     <section class="px-10 py-3 flex justify-between">
@@ -87,7 +87,7 @@
       </div>
       
 
-      <button type="button" class="text-[#53eafd] font-bold font-[Orbitron] border px-4 lg:px-6 rounded-xl cursor-pointer">
+      <button type="button" id="showall" class="text-[#53eafd] font-bold font-[Orbitron] border px-4 lg:px-6 rounded-xl cursor-pointer">
         Show All Maps
       </button>
     </section>
@@ -96,17 +96,277 @@
 
 <!-- MAP GALLERY -->
 <section id="map-gallery" class="px-10 pb-10">
-  <h2 id="gallery-title" class="text-[#53eafd] text-2xl font-bold font-[Orbitron] mb-6">
-    Select a Map Category
-  </h2>
 
-  <div id="map-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-    <!-- Map images will appear here -->
+  <div id="map-grid" class="flex flex-col gap-6">
+    <div id="autumn-maps" class="hidden grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-6">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727341487/area-13_pmxogf.webp" alt="Area 13">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727341474/industrial-canal_fnqaby.webp" alt="Industrial Canal
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727341475/iron-curtain_blo0oi.webp" alt="Iron Curtain
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1753209949/fortress-rampart_pnofyb.webp" alt="Fortress Rampart
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727341482/golden-ring_elnsgd.webp" alt="Gold Ring
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1753209949/maple-groves_klfdqb.webp" alt="Maple Groves
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1743678135/new-roswell_pwq0oy.webp" alt="New Roswell
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727341476/ravens-hill_bmgiqj.webp" alt="Ravens Hill
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727341486/steel-grip_hwcegf.webp" alt="Steel Grip
+">
+    </div>
+
+    <!-- WINTER MAPS  -->
+
+    <div id="winter-maps" class="hidden grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-6">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346064/backwater-like_say2yd.webp" alt="Backwater Like
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346067/bears-like_u68gko.webp" alt="Bears Like
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346035/cold-war_pc3my9.webp" alt="Cold War
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346036/fishing-hole_we80pa.webp" alt="Fishing Hole
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346037/fjords_mok2yy.webp" alt="Fjords
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346039/forgotten-post_ivtrwm.webp" alt="Forgotten Post
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346040/frosty-hour_mejrfy.webp" alt="Frosty Hour
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346044/frozen-bay_osj0gz.webp" alt="Frozen Bay
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346042/hermits-land_sxwupg.webp" alt="Hermits Land
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346048/ice-chains_nu30xu.webp" alt="Ice Chains
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346046/ice-house_qzjzgk.webp" alt="Ice House
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346050/icy-mountain_ffcq8r.webp" alt="Icy Mountain
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346051/long-crusade_kgxf4f.webp" alt="Long Crusade
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1738857670/mountain_village_frcj8t.webp" alt="Mountain Village
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346053/northern-transit_bav1hl.webp" alt="Northern Transit
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346055/severe-cold_mmtqvl.webp" alt="Severe Cold
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346057/sub-zero-lands_ktfq3o.webp" alt="Sub-Zero Lands
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346060/thaw_kuopb3.webp" alt="Thaw
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727346062/ugly-tongue_wofoco.webp" alt="Ugly Tongue
+">
+     </div>
+
+     <!-- DESERT MAPS -->
+
+     <div id="desert-maps" class="hidden grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-6">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342062/area-of-scavengers_xu2gx0.webp" alt="Area Of Scavengers
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342064/a-wrong-way-turn_o3wphp.webp" alt="A Wrong Way Turn
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342066/bloody-shore_upavqk.webp" alt="Bloody Shore
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342067/caesars-islands_cogjpk.webp" alt="Caesars Islands
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342069/coral-bay_tdr2f0.webp" alt="Coral Bay
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342071/cryobase_vavmhd.webp" alt="Cryobase
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342073/deadly-cliff_vsobh1.webp" alt="Deadly Cliff
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342035/desert-cross_dqxseg.webp" alt="Desert Cross
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342035/desert-treasure_kie5yf.webp" alt="Desert Treasure
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342036/difficult-choice_pkdped.webp" alt="Difficult Choice
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342038/grand-canyon_psjysr.webp" alt="Grand Canyon
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342039/inferno_tvtkdf.webp" alt="Inferno
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342041/mountain-road_djlr3a.webp" alt="Mountain Road
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342042/no-trace_f97kxb.webp" alt="No Trace
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342043/sandy-bay_bndtrg.webp" alt="Sandy Bay
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342045/simoom_zjjgwc.webp" alt="Simoom
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342046/suez-canal_wrdnmh.webp" alt="Suez Canal
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342048/the-abandoned-oasis_twofvw.webp" alt="The Abandoned Oasis
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342049/the-canyon_qzknid.webp" alt="The Canyon
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342051/the-pass_ngcndf.webp" alt="The Pass
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342052/the-silk-road_omkrrz.webp" alt="The Silk Road
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342054/thorny-path_klfn82.webp" alt="Thorny Path
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342055/two-mountains_e5td1y.webp" alt="Two Mountains
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342057/whirlwind_ge7bjm.webp" alt="Whirlwind
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342058/yawara-lake_p13gf3.webp" alt="Yawara Lake
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727342061/yrinwy-reservoir_gsi6v1.webp" alt="Yrinwy Reservoir
+">
+     </div>
+
+     <!-- JUNGLE MAPS -->
+
+     <div id="jungle-maps" class="hidden grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-6">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343440/abysm_pjvt8n.webp" alt="Abysm
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343453/ancestral-land_ezcisa.webp" alt="Ancestral Land
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343444/bad-luck_flso9o.webp" alt="Bad Luck
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343455/bottleneck_ecotsi.webp" alt="Bottleneck
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343446/close-contact_ihei8q.webp" alt="Close Contact
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343447/crossfire_uxpaeh.webp" alt="Crossfire
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343449/crosslake_ofu4wa.webp" alt="Crosslake
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343451/cuba_f5rrog.webp" alt="Cuba
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343456/enemy-at-the-gates_r5uyar.webp" alt="Enemy at the Gates
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343458/fort-kyten_o6xb6w.webp" alt="Fort Kyten
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343460/full-isolation_sr6y2g.webp" alt="Full Isolation
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343462/heart-of-war_espljb.webp" alt="Heart of War
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343464/hidden-trails_vrfjrj.webp" alt="Hidden Trails
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343466/interfluve_j9mew5.webp" alt="Interfluve
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343468/in-the-middle-of-nowhere_esohgw.webp" alt="In the Middle of Nowhere
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343470/king-of-the-hill_xhdpot.webp" alt="King of the Hill
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343471/maya-lands_wfv3oj.webp" alt="Maya Lands
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343473/prize-ring_ufgj6u.webp" alt="Prize Ring
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343475/risk-area_oabm3w.webp" alt="Risk Area
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343403/short-distance_qwvufh.webp" alt="Short Distance
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343404/the-coast-of-claws_w4myhj.webp" alt="The Coast of Claws
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343405/the-crossroad_zmbg41.webp" alt="The Crossroad
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343406/the-island_pja98t.webp" alt="The Island
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343417/the-jaguar-trail_dujrio.webp" alt="The Jaguar Trail
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343419/the-lost-road_ajmfqz.webp" alt="The Lost Road
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343420/the-new-world_gywikj.webp" alt="The New World
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343422/the-pressure-point_fwrqge.webp" alt="The Pressure Point
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343423/the-strategic-heights_kbx1pc.webp" alt="The Strategic Heights
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343425/the-wicked-strait_c7ruwp.webp" alt="The Wicked Strait
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343426/thunderhead_oxtjyi.webp" alt="Thunderhead
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343428/twangu-isthmus_nwjsaq.webp" alt="Twangu Isthmus
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343430/twin-coasts_hdo7gj.webp" alt="Twin Coasts
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343431/two-riverbanks_njxabl.webp" alt="Two Riverbanks
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343433/veracruz_fvmmph.webp" alt="Veracruz
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343435/water-barrier_aefmdo.webp" alt="Water Barrier
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343438/water-shackles_jkcm58.webp" alt="Water Shackles
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343436/whale-bay_qo4h5y.webp" alt="Whale Bay
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727343442/wild-clover_kckhsp.webp" alt="Wild Clover
+">
+     </div>
+
+     <!-- MIDLAND MAPS -->
+
+     <div id="midland-maps" class="hidden grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-6">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345432/atuin-plateau_afeill.webp" alt="A’tuin Plateau
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345434/fishermans-harbor_cscf9m.webp" alt="Fishermans Harbor
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345436/forty-roads_xueksz.webp" alt="Forty Roads
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345438/highway_p61r5v.webp" alt="Highway
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345441/h-islands_dzkedr.webp" alt="H Islands
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345412/hostile-dream_rwmikd.webp" alt="Hostile Dream
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345411/industrial-zone_muqyhw.webp" alt="Industrial Zone
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345413/oculus_ml6t4m.webp" alt="Oculus
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345415/over-the-hill_owufqd.webp" alt="Over the Hill
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345416/port-of-bjorn_ke7chg.webp" alt="Port Of Bjorn
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345418/razor-blade_nl2i83.webp" alt="Razor Blade
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345420/seclusion_wzcrly.webp" alt="Seclusion
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345421/silent-greek_wowbxd.webp" alt="Silent Greek
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345423/silent-hill_mvwdoi.webp" alt="Silent Hill
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345425/strange-shores_s4dvka.webp" alt="Strange Shores
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345427/the-river-styx_upf8nh.webp" alt="The River Styx
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345428/third-wheel_yluzzm.webp" alt="Third Wheel
+">
+      <img src="https://res.cloudinary.com/dsy8hantq/image/upload/v1727345430/wild-lagoon_diqqqc.webp" alt="Wild Lagoon
+">
+     </div>
   </div>
 </section>
 
-  </main>
+<!-- LIGHTBOX -->
+<div id="mapInfo" class="hidden flex-col gap-3 justify-center items-center fixed inset-0 z-50 bg-black/90 ">
 
-  sr
+  <!-- CLOSE BUTTON  -->
+  <div id="hideMapBtn" class="flex w-12 h-12 items-center border-2 border-[#53eafd]/30 rounded-full justify-center absolute right-8 top-10 cursor-pointer hover:scale-110 animation-all duration-300">
+    <i class="fa-solid fa-xmark text-[#53eafd] "></i>
+  </div>
+
+  <!-- PREVIOUS BUTTON  -->
+  <div id="previous" class="absolute left-10 border-2 border-[#53eafd]/30 p-3 cursor-pointer">
+    <i class="fa-solid fa-backward text-[#53eafd]"></i>
+  </div>
+
+  <!-- FORWARD BUTTON  -->
+  <div id="forward" class="absolute right-10 border-2 border-[#53eafd]/30 p-3 cursor-pointer">
+    <i class="fa-solid fa-forward text-[#53eafd]"></i>
+  </div>
+  
+  <p id="mapName" class="text-white text-2xl font-bold">
+
+  </p>
+
+  <img id="mapImg" src="" alt="" class="max-w-[90vw] max-h-[90vh] w-auto h-auto object-contain">
+</div>
+  </main>
+  <script src="maps.js"></script>
 </body>
 </html>
